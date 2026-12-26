@@ -1,4 +1,4 @@
-# Wenxuan Zhao (Vincent)
+# Wenxuan Zhao 
 
 Personal academic homepage at [zenithwaltzxystus.github.io](https://zenithwaltzxystus.github.io/).
 
