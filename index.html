@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wenxuan Zhao (Vincent) | CASIA</title>
-  <meta name="description" content="Wenxuan Zhao (Vincent, 赵文轩) is a Ph.D. student at the Institute of Automation, Chinese Academy of Sciences. Research on multimodal agents, reinforcement learning and streaming video.">
+  <title>Wenxuan Zhao (Vincent) | CASIA &amp; ZGCA</title>
+  <meta name="description" content="Wenxuan Zhao (Vincent) is a Ph.D. student at CASIA in a joint training program with Zhongguancun Academy. He studies multimodal agents and reinforcement learning.">
   <meta name="author" content="Wenxuan Zhao">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://zenithwaltzxystus.github.io/">
-  <meta property="og:title" content="Wenxuan Zhao (Vincent) | CASIA">
+  <meta property="og:title" content="Wenxuan Zhao (Vincent) | CASIA &amp; ZGCA">
   <meta property="og:description" content="Research on how multimodal agents gather evidence and decide when to respond.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://zenithwaltzxystus.github.io/">
@@ -19,21 +19,22 @@
   <script>
     const root = document.documentElement;
     root.classList.add('js');
-    if (new URLSearchParams(location.search).get('lang') === 'zh') root.lang = 'zh-CN';
     try {if (['light','dark'].includes(localStorage.theme)) root.dataset.theme = localStorage.theme} catch {}
   </script>
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="site.js?v=2" defer></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Wenxuan Zhao","alternateName":["Vincent Zhao","赵文轩"],
+  {"@context":"https://schema.org","@type":"Person","name":"Wenxuan Zhao","alternateName":["Vincent Zhao","Vincent"],
    "url":"https://zenithwaltzxystus.github.io/","sameAs":["https://github.com/Zenithwaltzxystus"],
-   "affiliation":{"@type":"Organization","name":"Institute of Automation, Chinese Academy of Sciences","url":"https://ia.cas.cn/"},
-   "alumniOf":{"@type":"CollegeOrUniversity","name":"Wuhan University","url":"https://en.whu.edu.cn/"},
+   "affiliation":[
+     {"@type":"Organization","name":"Institute of Automation, Chinese Academy of Sciences","url":"https://ia.cas.cn/"},
+     {"@type":"EducationalOrganization","name":"Zhongguancun Academy","url":"https://www.bza.edu.cn/en/"}
+   ],
    "knowsAbout":["Multimodal agents","Reinforcement learning","Streaming video understanding","Document question answering"]}
   </script>
 </head>
 <body>
-  <a class="skip" href="#content"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+  <a class="skip" href="#content">Skip to content</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
     <symbol id="github" viewBox="0 0 24 24">
       <path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.8 23.39c.6.11.82-.26.82-.58v-2.4c-3.34.72-4.04-1.42-4.04-1.42-.54-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.13-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.44 11.44 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.47c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/>
@@ -50,18 +51,18 @@
   </svg>
   <div class="layout">
     <div class="tools interactive">
-      <button type="button" id="lang" aria-label="切换到中文"><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">English</span></button>
       <button type="button" id="theme" aria-label="Toggle dark mode"><svg class="ico" aria-hidden="true"><use href="#moon"/></svg></button>
     </div>
     <header class="profile">
       <img src="assets/avatar.jpg" class="avatar" alt="Vincent’s GitHub avatar" width="150" height="150" fetchpriority="high">
       <div class="identity">
         <h1>Wenxuan Zhao</h1>
-        <div class="alias"><i>Vincent</i><span lang="zh-CN">赵文轩</span></div>
-        <div class="role"><span class="en">Ph.D. Student</span><span class="zh">博士研究生</span></div>
-        <a class="institute" href="https://ia.cas.cn/" target="_blank" rel="noopener">
-          <span class="en">Institute of Automation, <br>Chinese Academy of Sciences</span><span class="zh">中国科学院自动化研究所</span>
-        </a>
+        <div class="alias"><i>Vincent</i></div>
+        <div class="role">Ph.D. Student</div>
+        <div class="affiliations">
+          <a class="institute" href="https://ia.cas.cn/" target="_blank" rel="noopener">Institute of Automation, <br>Chinese Academy of Sciences</a>
+          <a class="institute" href="https://www.bza.edu.cn/en/" target="_blank" rel="noopener">Zhongguancun Academy</a>
+        </div>
       </div>
       <div class="contact">
         <div class="email"><a href="mailto:zhaowenxuan2026@ia.ac.cn" id="email">zhaowenxuan2026@ia.ac.cn</a>
@@ -69,52 +70,40 @@
         </div>
         <div class="social">
           <a href="https://github.com/Zenithwaltzxystus" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-          <a href="assets/Wenxuan-Zhao-CV.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg><span class="en">CV</span><span class="zh">英文简历</span></a>
+          <a href="assets/Wenxuan-Zhao-CV.pdf?v=2" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg>CV</a>
         </div>
       </div>
     </header>
 
     <main id="content">
       <section id="about">
-        <h2><span class="en">About Me</span><span class="zh">关于我</span></h2>
-        <div class="en">
-          <p>I'm <strong>Wenxuan Zhao</strong> (Vincent), a Ph.D. student at the <a href="https://ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences</a> (CASIA), advised by <a href="https://people.ucas.ac.cn/~huangkaiqi">Prof. Kaiqi Huang</a>. I received my B.Eng. in Navigation Engineering from <a href="https://en.whu.edu.cn/">Wuhan University</a> in 2026.</p>
-          <p>I study how <strong>multimodal agents</strong> decide where to look next and when they have enough evidence to respond. My work spans visually rich documents and live video streams.</p>
-        </div>
-        <div class="zh">
-          <p>我是<strong>赵文轩</strong>（Vincent），目前在<a href="https://ia.cas.cn/">中国科学院自动化研究所</a>攻读模式识别与智能系统专业博士学位，导师是<a href="https://people.ucas.ac.cn/~huangkaiqi">黄凯奇研究员</a>。2026 年，我在<a href="https://www.whu.edu.cn/">武汉大学</a>获得导航工程专业工学学士学位。</p>
-          <p>我关注<strong>多模态智能体</strong>如何决定下一步去哪里寻找信息，以及何时有足够的证据作出回答。目前主要研究复杂文档问答和流式视频理解。</p>
-        </div>
+        <h2>About Me</h2>
+        <p>I’m <strong>Wenxuan Zhao</strong> (Vincent), a Ph.D. student in a joint training program between the <a href="https://ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences</a> (CASIA) and <a href="https://www.bza.edu.cn/en/">Zhongguancun Academy</a> (ZGCA). My advisor is <a href="https://people.ucas.ac.cn/~huangkaiqi">Prof. Kaiqi Huang</a>.</p>
+        <p>My research interests lie in <strong>multimodal agents</strong>, <strong>reinforcement learning</strong>, and <strong>vision-language model post-training</strong>. I’m particularly interested in how agents learn to gather evidence and decide when to act under uncertainty. In document question answering, I study how agents can locate and combine evidence across text, figures, and tables in long documents. In streaming video, I explore how models can anticipate events, revise their predictions as a scene unfolds, and respond at the right moment.</p>
       </section>
 
       <section id="research">
-        <h2><span class="en">Research Interests</span><span class="zh">研究方向</span></h2>
-        <ul class="interests en">
-          <li><strong>Agentic reinforcement learning.</strong> Learning to retrieve pages, inspect figures and read text without expert demonstrations.</li>
-          <li><strong>Streaming video understanding.</strong> Teaching video models when to prepare a response, when to withdraw it and when to speak.</li>
-        </ul>
-        <ul class="interests zh">
-          <li><strong>智能体强化学习。</strong>在没有专家示范的情况下，让模型学会检索页面、查看图表和识别文字。</li>
-          <li><strong>流式视频理解。</strong>通过同策略自蒸馏，让模型根据画面变化决定何时准备回答、何时撤回准备、何时开口。</li>
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li><strong>Document understanding.</strong> In <a href="#dfar">DFAR</a>, I use a reward curriculum to teach agents to find visual evidence and use tools without expert demonstrations.</li>
+          <li><strong>Streaming video understanding.</strong> In <a href="#p2c">Prepare to Commit</a>, I use on-policy self-distillation to teach video models when to wait, prepare, cancel, or respond.</li>
         </ul>
       </section>
 
       <section id="news">
-        <h2><span class="en">News</span><span class="zh">近期动态</span></h2>
+        <h2>News</h2>
         <ul class="news-list">
-          <li><time datetime="2026-12"><span class="en">Dec 2026</span><span class="zh">2026 年 12 月</span></time>
-            <span class="en">We released <a href="#p2c">Prepare to Commit</a> and its <a href="https://github.com/Zenithwaltzxystus/Prepare-to-Commit">training and evaluation code</a>.</span>
-            <span class="zh">我们发布了 <a href="#p2c">Prepare to Commit</a> 预印本，并开源了<a href="https://github.com/Zenithwaltzxystus/Prepare-to-Commit">训练和评测代码</a>。</span>
+          <li><time datetime="2026-12">Dec 2026</time>
+            <span>We released <a href="#p2c">Prepare to Commit</a> and its <a href="https://github.com/Zenithwaltzxystus/Prepare-to-Commit">training and evaluation code</a>.</span>
           </li>
-          <li><time datetime="2026-12"><span class="en">Dec 2026</span><span class="zh">2026 年 12 月</span></time>
-            <span class="en">The <a href="https://github.com/Zenithwaltzxystus/DFAR">code</a> for <a href="#dfar">DFAR</a>, accepted at <strong>AAAI 2027</strong>, is now available.</span>
-            <span class="zh">我们开源了 <strong>AAAI 2027</strong> 录用论文 <a href="#dfar">DFAR</a> 的<a href="https://github.com/Zenithwaltzxystus/DFAR">代码</a>。</span>
+          <li><time datetime="2026-12">Dec 2026</time>
+            <span>The <a href="https://github.com/Zenithwaltzxystus/DFAR">code</a> for <a href="#dfar">DFAR</a>, accepted at <strong>AAAI 2027</strong>, is now available.</span>
           </li>
         </ul>
       </section>
 
       <section id="publications">
-        <h2><span class="en">Publications</span><span class="zh">论文与预印本</span></h2>
+        <h2>Publications</h2>
         <article class="paper" id="dfar">
           <a class="preview" href="assets/dfar-framework.png" data-paper="dfar" aria-label="View DFAR figures">
             <img class="thumb" src="assets/dfar-framework.png" width="2379" height="948" alt="DFAR agent, tool use and reward curriculum">
@@ -124,17 +113,16 @@
           <div class="paper-info">
             <h3 lang="en"><a href="https://arxiv.org/abs/2612.31885" target="_blank" rel="noopener">DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering</a></h3>
             <p class="authors" lang="en"><strong>Wenxuan Zhao</strong><sup>*</sup>, Xin Wei<sup>*</sup>, Zhiyu Lin<sup>†</sup>, Rongkang Wang, Hongbo Sun, Han Fang, Jinglin Xu, Ye Yuan, Zhongjiang He, Hao Sun<sup>†</sup></p>
-            <p class="where"><span class="en">AAAI Conference on Artificial Intelligence, 2027</span><span class="zh">AAAI 2027，已录用</span></p>
+            <p class="where">AAAI Conference on Artificial Intelligence, 2027</p>
             <div class="actions">
               <a href="https://arxiv.org/pdf/2612.31885" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg>PDF</a>
-              <a href="https://github.com/Zenithwaltzxystus/DFAR" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg><span class="en">Code</span><span class="zh">代码</span></a>
+              <a href="https://github.com/Zenithwaltzxystus/DFAR" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
               <button type="button" class="interactive cite" data-paper="dfar"><svg class="ico" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
-              <button type="button" class="interactive abstract-switch" aria-controls="dfar-abstract" aria-expanded="false"><span class="en">Abstract</span><span class="zh">摘要</span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              <button type="button" class="interactive abstract-switch" aria-controls="dfar-abstract" aria-expanded="false">Abstract<svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
             </div>
           </div>
           <div class="abstract" id="dfar-abstract" hidden>
-            <p class="en">Finding the answer in a long document can require several steps. An agent may need to retrieve a page, crop a plot and read a tiny axis label. DFAR learns these actions without expert demonstrations. The reward first encourages valid tool calls, then puts more weight on relevant evidence and accurate answers. We evaluate the approach on ViDoSeek, SlideVQA and MMLongBench.</p>
-            <p class="zh">在长文档里回答问题，智能体可能需要先检索页面，再裁剪图表，最后识别坐标轴上的小字。DFAR 无需专家演示这些步骤。训练初期，奖励鼓励模型正确调用工具，之后逐步提高证据相关性与答案准确性的权重。我们在 ViDoSeek、SlideVQA 和 MMLongBench 上验证了这一方法。</p>
+            <p>Finding the answer in a long document can require several steps. An agent may need to retrieve a page, crop a plot and read a tiny axis label. DFAR learns these actions without expert demonstrations. The reward first encourages valid tool calls, then puts more weight on relevant evidence and accurate answers. We evaluate the approach on ViDoSeek, SlideVQA and MMLongBench.</p>
           </div>
         </article>
         <article class="paper" id="p2c">
@@ -146,67 +134,56 @@
           <div class="paper-info">
             <h3 lang="en"><a href="https://arxiv.org/abs/2612.36752" target="_blank" rel="noopener">Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing</a></h3>
             <p class="authors" lang="en"><strong>Wenxuan Zhao</strong>, Xiaokun Feng, Rongkang Wang, Kaiqi Huang<sup>†</sup></p>
-            <p class="where"><span class="en">arXiv preprint, 2026</span><span class="zh">arXiv 预印本，2026</span></p>
+            <p class="where">arXiv preprint, 2026</p>
             <div class="actions">
               <a href="https://arxiv.org/pdf/2612.36752" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg>PDF</a>
-              <a href="https://github.com/Zenithwaltzxystus/Prepare-to-Commit" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg><span class="en">Code</span><span class="zh">代码</span></a>
+              <a href="https://github.com/Zenithwaltzxystus/Prepare-to-Commit" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
               <button type="button" class="interactive cite" data-paper="p2c"><svg class="ico" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
-              <button type="button" class="interactive abstract-switch" aria-controls="p2c-abstract" aria-expanded="false"><span class="en">Abstract</span><span class="zh">摘要</span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              <button type="button" class="interactive abstract-switch" aria-controls="p2c-abstract" aria-expanded="false">Abstract<svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
             </div>
           </div>
           <div class="abstract" id="p2c-abstract" hidden>
-            <p class="en">A person picks up a kettle. Should a video assistant prepare to announce that water is being poured? What if the kettle goes straight back on the table? P2C allows the model to wait, prepare a response, cancel it or speak. During on-policy self-distillation, the model uses its own decision history to learn which action fits the evidence. This improves all eight timing metrics over continued supervised fine-tuning.</p>
-            <p class="zh">有人提起水壶，视频助手是否该为“开始倒水”准备提醒？如果水壶又被放下呢？P2C 把决策分成等待、准备、撤回和响应四种动作。训练时，模型根据自身的决策历史和当前可见的证据重新确定学习目标。相比继续进行监督微调，同策略自蒸馏在八项时机指标上均有提升。</p>
+            <p>A person picks up a kettle. Should a video assistant prepare to announce that water is being poured? What if the kettle goes straight back on the table? P2C allows the model to wait, prepare a response, cancel it or speak. During on-policy self-distillation, the model uses its own decision history to learn which action fits the evidence. This improves all eight timing metrics over continued supervised fine-tuning.</p>
           </div>
         </article>
-        <p class="author-key"><span class="en">* Equal contribution &nbsp;&nbsp; † Corresponding author</span><span class="zh">* 共同第一作者　† 通讯作者</span></p>
+        <p class="author-key">* Equal contribution &nbsp;&nbsp; † Corresponding author</p>
       </section>
       <section id="projects">
-        <h2><span class="en">Selected Projects</span><span class="zh">研究项目</span></h2>
+        <h2>Selected Projects</h2>
         <div class="entry">
-          <h3><span class="en">Proactive Interaction in Streaming Video</span><span class="zh">流式视频主动交互模型训练与评测</span></h3>
-          <span class="date"><span class="en">Sep 2026 – Dec 2026</span><span class="zh">2026 年 9 月至 12 月</span></span>
-          <p class="en">I built a pipeline to align videos with time-stamped instructions and evaluated six tasks. I studied how the training examples and sampling strategy affect both response timing and answer quality.</p>
-          <p class="zh">我搭建了多源视频数据处理流程，将视频内容和指令在时间上对齐，并统一了六项任务的评测流程，研究训练数据的构成与采样策略如何影响模型的响应时机和回答质量。</p>
+          <h3>Proactive Interaction in Streaming Video</h3>
+          <span class="date">Sep 2026 – Dec 2026</span>
+          <p>I built a pipeline to align videos with time-stamped instructions and evaluated six tasks. I studied how the training examples and sampling strategy affect both response timing and answer quality.</p>
         </div>
         <div class="entry">
-          <h3><span class="en">Open-Vocabulary 3D Vision-and-Language Navigation</span><span class="zh">开放词汇三维视觉语言导航</span></h3>
-          <span class="date"><span class="en">Feb 2025 – Jul 2025</span><span class="zh">2025 年 2 月至 7 月</span></span>
-          <p class="en">At Wuhan University, I used self-distillation and cross-modal distillation to align 3D point clouds with image and text features. This helps a navigation agent relate words in an instruction to objects in an unfamiliar scene.</p>
-          <p class="zh">在武汉大学读本科期间，我通过自蒸馏和跨模态蒸馏将三维点云与图像、文本特征对齐，让导航智能体能把指令中的词语与陌生环境中的物体联系起来。</p>
+          <h3>Open-Vocabulary 3D Vision-and-Language Navigation</h3>
+          <span class="date">Feb 2025 – Jul 2025</span>
+          <p>At Wuhan University, I used self-distillation and cross-modal distillation to align 3D point clouds with image and text features. This helps a navigation agent relate words in an instruction to objects in an unfamiliar scene.</p>
         </div>
       </section>
       <section id="education">
-        <h2><span class="en">Education</span><span class="zh">教育经历</span></h2>
+        <h2>Education</h2>
         <div class="entry">
-          <h3><span class="en">Institute of Automation, Chinese Academy of Sciences</span><span class="zh">中国科学院自动化研究所</span></h3>
-          <span class="date"><span class="en">Sep 2026 – Present</span><span class="zh">2026 年 9 月至今</span></span>
-          <p class="en">Ph.D. student in Pattern Recognition and Intelligent Systems</p>
-          <p class="zh">模式识别与智能系统，博士研究生</p>
-        </div>
-        <div class="entry">
-          <h3><span class="en">Wuhan University</span><span class="zh">武汉大学</span></h3>
-          <span class="date"><span class="en">Sep 2022 – Jun 2026</span><span class="zh">2022 年 9 月至 2026 年 6 月</span></span>
-          <p class="en">B.Eng. in Navigation Engineering</p>
-          <p class="zh">导航工程，工学学士</p>
+          <h3>Institute of Automation, Chinese Academy of Sciences</h3>
+          <span class="date">Sep 2026 – Present</span>
+          <p>Ph.D. student in Pattern Recognition and Intelligent Systems<br>Joint doctoral training with <a href="https://www.bza.edu.cn/en/">Zhongguancun Academy</a> (ZGCA)</p>
         </div>
       </section>
       <section id="experience">
-        <h2><span class="en">Research Internship</span><span class="zh">实习经历</span></h2>
+        <h2>Research Internship</h2>
         <div class="entry">
-          <h3><span class="en">TeleAI, China Telecom</span><span class="zh">中电信人工智能研究院（TeleAI）</span></h3>
-          <span class="date"><span class="en">Oct 2025 – Jun 2026</span><span class="zh">2025 年 10 月至 2026 年 6 月</span></span>
-          <p class="en">As a multimodal AI research intern, I worked on document retrieval and reinforcement learning. This work led to <a href="#dfar">DFAR</a>.</p>
-          <p class="zh">担任多模态大模型算法实习生，研究多模态文档检索与智能体强化学习。在此期间完成了 <a href="#dfar">DFAR</a> 的研究工作。</p>
+          <h3>TeleAI, China Telecom</h3>
+          <span class="date">Oct 2025 – Jun 2026</span>
+          <p>As a multimodal AI research intern, I worked on document retrieval and reinforcement learning. This work led to <a href="#dfar">DFAR</a>.</p>
         </div>
       </section>
       <section id="honors">
-        <h2><span class="en">Selected Honors &amp; Awards</span><span class="zh">荣誉与奖励</span></h2>
+        <h2>Selected Honors &amp; Awards</h2>
         <ul class="honors">
-          <li><span class="en"><strong>National Scholarship</strong>, Wuhan University</span><span class="zh"><strong>本科生国家奖学金</strong>，武汉大学</span></li>
-          <li><span class="en">Silver Award, “Internet+” Innovation and Entrepreneurship Competition, Hubei</span><span class="zh">“互联网+”大赛湖北省银奖</span><time>2024</time></li>
-          <li><span class="en">Silver Award, 16th Ziqiang Cup, Wuhan University</span><span class="zh">第 16 届武汉大学“自强杯”学生课外科技作品竞赛银奖</span><time>2024</time></li>
-          <li><span class="en">First Prize, Chinese Mathematics Competitions</span><span class="zh">全国大学生数学竞赛一等奖</span><time>2023</time></li>
+          <li><span><strong>National Scholarship</strong>, Wuhan University</span></li>
+          <li>Silver Award, “Internet+” Innovation and Entrepreneurship Competition, Hubei<time>2024</time></li>
+          <li>Silver Award, 16th Ziqiang Cup, Wuhan University<time>2024</time></li>
+          <li>First Prize, Chinese Mathematics Competitions<time>2023</time></li>
         </ul>
       </section>
       <footer>
@@ -219,7 +196,7 @@
             <path d="M29 12q6 9 15 4m-1 7 9 8-6 8m13-30 24 4q-17 13-24-4Z" stroke="currentColor" fill="#e9b465"/>
             <path d="m60 10 23 3m-27-6h.5" stroke-width="2"/>
           </svg>
-          <span class="en">Back to top ↑</span><span class="zh">回到顶部 ↑</span>
+          Back to top ↑
         </a>
       </footer>
     </main>
@@ -232,15 +209,15 @@
     <div id="bib" hidden>
       <pre id="bib-text" tabindex="0" lang="en"></pre>
       <div class="actions">
-        <button type="button" id="copy-bib"><svg class="ico" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy BibTeX</span><span class="zh">复制引用</span></button>
-        <a id="download-bib" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg><span class="en">Download .bib</span><span class="zh">下载 .bib</span></a>
+        <button type="button" id="copy-bib"><svg class="ico" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button>
+        <a id="download-bib" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Download .bib</a>
       </div>
     </div>
     <div id="gallery" hidden>
       <div class="actions">
-        <button type="button" data-figure="framework"><span class="en">Framework</span><span class="zh">方法框架</span></button>
-        <button type="button" data-figure="example"><span class="en">Example</span><span class="zh">任务示例</span></button>
-        <a id="open-full" href="assets/dfar-framework.png" target="_blank" rel="noopener"><span class="en">Full size ↗</span><span class="zh">查看原图 ↗</span></a>
+        <button type="button" data-figure="framework">Framework</button>
+        <button type="button" data-figure="example">Example</button>
+        <a id="open-full" href="assets/dfar-framework.png" target="_blank" rel="noopener">Full size ↗</a>
       </div>
       <figure><img id="full-figure" alt=""><figcaption aria-live="polite"></figcaption></figure>
     </div>

@@ -24,8 +24,8 @@
   --line: #dbe3ea;
   --edge: #b5c5d2;
   --soft: #f3f7fb;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --serif: 'Crimson Pro', Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --serif: 'Crimson Pro', Georgia, 'Times New Roman', serif;
 }
 :root[data-theme=dark] {
   color-scheme: dark;
@@ -43,7 +43,7 @@
 * { box-sizing: border-box }
 html { scroll-padding-top: 30px; scroll-behavior: smooth }
 body { margin: 0; font: 400 19px/1.46 var(--serif); background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased }
-[hidden], .interactive, :root:not([lang="zh-CN"]) .zh, :root[lang="zh-CN"] .en { display:none!important }
+[hidden], .interactive { display:none!important }
 .js .interactive { display:inline-flex!important }
 .icons { position:absolute; width:0; height:0; overflow:hidden }
 .ico { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; flex: none }
@@ -69,17 +69,14 @@ section+section { margin-top: 26px }
 .tools { position: absolute; right: 0; top: 67px; gap: 12px; align-items: center; color: var(--muted); font: 500 14px/1 var(--sans) }
 .tools button, #copy-email, #close-viewer { display: flex; align-items: center; justify-content: center; height: 33px; min-width: 28px }
 .tools button:hover, #copy-email:hover, #close-viewer:hover { color: var(--link) }
-#lang { gap: 7px; white-space: nowrap }
-#theme { font-size: 18px; position:relative; padding-left: 12px }
-#theme::before { content: ""; position: absolute; left: 0; top: 9px; bottom: 9px; width: 1px; background: var(--line) }
-#about h2 { padding-right: 120px }
+#theme { font-size: 18px }
+#about h2 { padding-right: 44px }
 .profile { text-align: center; position: sticky; top: 42px; padding-top: 9px; color: var(--ink) }
 .avatar { display: block; width: 154px; height: 154px; border-radius: 50%; margin: 0 auto 21px; object-fit: cover }
 .alias { display:flex; align-items: center; justify-content: center; gap: 12px; font-size: 20px; color: var(--muted); margin: 5px 0 0; line-height: 1.35 }
-.alias span { font-family:'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif; letter-spacing: .13em; font-weight: 550; font-size: 17px; position: relative; padding-left: 13px }
-.alias span::before { content:''; background: var(--edge); width:1px; height:13px; position:absolute; left:0; top:5px }
 .role { margin: 18px 0 6px; font-weight: 560; color: var(--strong); font-size: 19.5px }
-.institute { display: inline-block; color: inherit; line-height: 1.36; font-size: 18.5px }
+.affiliations { display: grid; gap: 3px }
+.institute { display: block; color: inherit; line-height: 1.36; font-size: 18.5px }
 .email,.social,.social a { display:flex; align-items:center; justify-content:center }
 .email { gap: 3px; font: 13.5px/1.55 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: -.35px; margin: 12px -8px 0 0 }
 #copy-email { color: var(--muted); min-width: 23px; font-size: 14px }
@@ -148,14 +145,6 @@ figcaption { margin:10px auto 0; font-size:17px; max-width: 44em }
 .feedback:empty { display:none }
 dialog .feedback { position:static; transform:none; margin-top:12px; background:none; color:var(--link); padding:0 }
 
-[lang="zh-CN"] body { font: 16px/1.8 var(--sans) }
-[lang="zh-CN"] h1, [lang="zh-CN"] .alias, [lang="zh-CN"] [lang="en"] { font-family: var(--serif) }
-[lang="zh-CN"] h2 { font-size:23px; line-height:1.35; letter-spacing:.04em }
-[lang="zh-CN"] .institute, [lang="zh-CN"] .role { font-size:16.5px }
-[lang="zh-CN"] .news-list li { grid-template-columns:112px 1fr }
-[lang="zh-CN"] :is(.date, time, .where,.author-key,footer) { font-size:14px; font-style:normal }
-[lang="zh-CN"] .entry h3 { font-size:17.5px; line-height:1.6 }
-[lang="zh-CN"] .abstract { font-size:16px }
 
 @media (max-width:1100px) {
   .layout { width: calc(100% - 64px); grid-template-columns: 228px minmax(0,1fr); gap: 40px }
@@ -173,11 +162,9 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .role { margin: 7px 0 1px; font-size: 18px }
   .institute { font-size: 17.5px }
   .institute br { display:none }
-  .institute .en { display:inline }
   .alias,.social,.email { justify-content:flex-start; margin:0 }
   .contact { margin-top: -4px }
   .alias { font-size: 18px; margin-top: 1px }
-  .alias span { font-size: 16px }
   .social { gap: 18px }
   #about h2 { padding-right:0 }
 }
@@ -188,7 +175,7 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .avatar { grid-row: 1; width: 102px; height:102px }
   h1 { font-size:29px }
   .role { font-size: 17.5px; margin: 5px 0 2px }
-  .institute { font-size: 16.5px; line-height:1.2 }
+  .institute { font-size: 16.5px; line-height:1.22 }
   .institute br { display:initial }
   .contact { display: flex; flex-wrap: wrap; grid-column: 1/-1; align-items:center; gap: 0 12px; justify-content: space-between; margin: 0 }
   .social { font-size:13px; gap:12px }
@@ -218,10 +205,6 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   dialog { padding: 16px }
   .modal-head h2 { font-size: 21px }
   pre { font-size:12.5px; padding: 13px }
-  [lang="zh-CN"] .news-list li { grid-template-columns: 96px 1fr }
-  [lang="zh-CN"] time { font-size: 13px }
-  [lang="zh-CN"] h2 { font-size:21px }
-  [lang="zh-CN"] .institute { font-size:15px }
 }
 @media (max-width:405px) {
   .social { gap: 12px }
@@ -230,7 +213,6 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .layout { width:calc(100% - 32px) }
   h1 { font-size:26px }
   .alias { font-size:17px }
-  .alias span { font-size:15px }
   .institute { font-size:15.5px }
   .email { font-size:12px }
   .actions { gap:5px }

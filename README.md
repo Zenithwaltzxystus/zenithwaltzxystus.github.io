@@ -1,6 +1,6 @@
 # Wenxuan Zhao (Vincent)
 
-Personal academic homepage at [zenithwaltzxystus.github.io](https://zenithwaltzxystus.github.io/). A [Chinese edition](https://zenithwaltzxystus.github.io/?lang=zh) is available from the language switch.
+Personal academic homepage at [zenithwaltzxystus.github.io](https://zenithwaltzxystus.github.io/).
 
 This is a static site. Open index.html in a browser or run the following command from this directory.
 
@@ -10,7 +10,7 @@ GitHub Pages serves the root of the main branch. There is no build step.
 
 ## Editing the site
 
-- Update both languages in index.html. Each paper has a stable section ID.
+- Update the page content in index.html. Each paper has a stable section ID.
 - Keep the citation and figure captions in site.js in sync with the paper.
 - Update the public CV in assets/Wenxuan-Zhao-CV.pdf and change styles in style.css.
 

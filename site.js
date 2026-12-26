@@ -2,9 +2,7 @@
 
 const one = (selector) => document.querySelector(selector);
 const all = (selector) => document.querySelectorAll(selector);
-const ui = (en, zh) => root.lang === 'zh-CN' ? zh : en;
 const viewer = one('#viewer');
-const toggleLanguage = one('#lang');
 const toggleTheme = one('#theme');
 const preferredDark = window.matchMedia('(prefers-color-scheme: dark)');
 
@@ -16,25 +14,13 @@ function label(el, text) {
 function theme(dark) {
   root.dataset.theme = dark ? 'dark' : 'light';
   toggleTheme.querySelector('use').setAttribute('href', dark ? '#sun' : '#moon');
-  label(toggleTheme, dark ? ui('Use light mode', '切换为浅色模式') : ui('Use dark mode', '切换为深色模式'));
+  label(toggleTheme, dark ? 'Use light mode' : 'Use dark mode');
 }
-function localize() {
-  document.title = ui('Wenxuan Zhao (Vincent) | CASIA', '赵文轩（Vincent）| 中国科学院自动化研究所');
-  label(toggleLanguage, ui('切换到中文', 'Switch to English'));
-  label(one('#copy-email'), ui('Copy email address', '复制邮箱地址'));
-  label(one('#close-viewer'), ui('Close', '关闭'));
-  label(one('#dfar .preview'), ui('View DFAR figures', '查看 DFAR 论文插图'));
-  label(one('#p2c .preview'), ui('View Prepare to Commit figures', '查看 P2C 论文插图'));
-  theme(root.dataset.theme ? root.dataset.theme === 'dark' : preferredDark.matches);
-}
-toggleLanguage.addEventListener('click', () => {
-  root.lang = ui('zh-CN', 'en');
-  const url = new URL(location.href);
-  if (root.lang === 'zh-CN') url.searchParams.set('lang', 'zh');
-  else url.searchParams.delete('lang');
-  try { history.replaceState(null, '', url); } catch {}
-  localize();
-});
+label(one('#copy-email'), 'Copy email address');
+label(one('#close-viewer'), 'Close');
+label(one('#dfar .preview'), 'View DFAR figures');
+label(one('#p2c .preview'), 'View Prepare to Commit figures');
+theme(root.dataset.theme ? root.dataset.theme === 'dark' : preferredDark.matches);
 toggleTheme.addEventListener('click', () => {
   theme(root.dataset.theme !== 'dark');
   try { localStorage.theme = root.dataset.theme; } catch {}
@@ -42,7 +28,6 @@ toggleTheme.addEventListener('click', () => {
 preferredDark.addEventListener?.('change', event => {
   try { if (!localStorage.theme) theme(event.matches); } catch {}
 });
-localize();
 
 let timer;
 async function copyText(source, successText) {
@@ -62,11 +47,11 @@ async function copyText(source, successText) {
   }
   clearTimeout(timer);
   all('.feedback').forEach(el => { el.textContent = ''; });
-  status.textContent = copied ? successText : ui('Text selected. Use Copy on your device.', '已选中文本，请使用系统复制功能。');
+  status.textContent = copied ? successText : 'Text selected. Use Copy on your device.';
   timer = setTimeout(() => { status.textContent = ''; }, 2400);
 }
-one('#copy-email').onclick = () => copyText(one('#email'), ui('Email copied', '邮箱已复制'));
-one('#copy-bib').onclick = () => copyText(one('#bib-text'), ui('BibTeX copied', '引用已复制'));
+one('#copy-email').onclick = () => copyText(one('#email'), 'Email copied');
+one('#copy-bib').onclick = () => copyText(one('#bib-text'), 'BibTeX copied');
 
 all('.abstract-switch').forEach(btn => btn.addEventListener('click', () => {
   const abstract = document.getElementById(btn.getAttribute('aria-controls'));
@@ -86,8 +71,8 @@ const papers = {
       '  url       = {https://arxiv.org/abs/2612.31885}',
       '}'
     ].join('\n'),
-    framework: ['DFAR learns to use document tools with a reward that changes over the course of training.', 'DFAR 通过随训练进度调整的奖励，学习如何调用文档工具。'],
-    example: ['The agent retrieves a page, inspects a chart and compares two percentages to answer a question.', '智能体检索页面、查看图表，并比较两个百分比来回答问题。']
+    framework: 'DFAR learns to use document tools with a reward that changes over the course of training.',
+    example: 'The agent retrieves a page, inspects a chart and compares two percentages to answer a question.'
   },
   p2c: {
     name: 'Prepare to Commit',
@@ -102,15 +87,15 @@ const papers = {
       '  url           = {https://arxiv.org/abs/2612.36752}',
       '}'
     ].join('\n'),
-    framework: ['P2C uses the model’s own action history to supervise decisions as new frames arrive.', 'P2C 根据模型自身的动作历史，为新画面到来时的决策提供监督。'],
-    example: ['The controller tracks when water is poured and when an image is saved or uploaded.', '控制器判断何时开始倒水，以及何时完成图片保存或上传。']
+    framework: 'P2C uses the model’s own action history to supervise decisions as new frames arrive.',
+    example: 'The controller tracks when water is poured and when an image is saved or uploaded.'
   }
 };
 
 let selected;
 function showFigure(key) {
   const image = one('#full-figure');
-  const caption = ui(...papers[selected][key]);
+  const caption = papers[selected][key];
   image.alt = caption;
   image.src = 'assets/' + selected + '-' + key + '.png';
   one('#open-full').href = image.src;
