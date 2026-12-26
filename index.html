@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wenxuan Zhao (Vincent) | CASIA &amp; ZGCA</title>
-  <meta name="description" content="Wenxuan Zhao (Vincent) is a Ph.D. student at CASIA in a joint training program with Zhongguancun Academy. He studies multimodal agents and reinforcement learning.">
+  <meta name="description" content="Wenxuan Zhao (Vincent) is a Ph.D. student in the CASIA–Zhongguancun Academy joint program. His research focuses on multimodal reasoning and vision-language models.">
   <meta name="author" content="Wenxuan Zhao">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://zenithwaltzxystus.github.io/">
   <meta property="og:title" content="Wenxuan Zhao (Vincent) | CASIA &amp; ZGCA">
-  <meta property="og:description" content="Research on how multimodal agents gather evidence and decide when to respond.">
+  <meta property="og:description" content="I study how vision-language models use visual evidence in multi-step reasoning and how they can learn from their mistakes.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://zenithwaltzxystus.github.io/">
   <meta property="og:image" content="https://zenithwaltzxystus.github.io/assets/avatar.jpg">
@@ -31,7 +31,7 @@
      {"@type":"Organization","name":"Institute of Automation, Chinese Academy of Sciences","url":"https://ia.cas.cn/"},
      {"@type":"EducationalOrganization","name":"Zhongguancun Academy","url":"https://www.bza.edu.cn/en/"}
    ],
-   "knowsAbout":["Multimodal agents","Reinforcement learning","Streaming video understanding","Document question answering"]}
+   "knowsAbout":["Multimodal reasoning","Vision-language model post-training","On-policy distillation","Reinforcement learning","Document question answering","Streaming video understanding"]}
   </script>
 </head>
 <body>
@@ -99,14 +99,15 @@
       <section id="about">
         <h2>About Me</h2>
         <p>I’m <strong>Wenxuan Zhao</strong> (Vincent), a Ph.D. student in a joint training program between the <a href="https://ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences</a> (CASIA) and <a href="https://www.bza.edu.cn/en/">Zhongguancun Academy</a> (ZGCA). My advisor is <a href="https://people.ucas.ac.cn/~huangkaiqi">Prof. Kaiqi Huang</a>.</p>
-        <p>My research interests lie in <strong>multimodal agents</strong>, <strong>reinforcement learning</strong>, and <strong>vision-language model post-training</strong>. I’m particularly interested in how agents learn to gather evidence and decide when to act under uncertainty. In document question answering, I study how agents can locate and combine evidence across text, figures, and tables in long documents. In streaming video, I explore how models can anticipate events, revise their predictions as a scene unfolds, and respond at the right moment.</p>
+        <p>My research interests lie in <strong>multimodal reasoning</strong> and <strong>post-training for vision-language models</strong>. I study how models use fine-grained visual evidence to solve multi-step problems, such as comparing growth rates in a chart or finding an angle in a geometric diagram. I’m particularly interested in how models can learn to check their reasoning against the image and correct mistakes along the way.</p>
       </section>
 
       <section id="research">
         <h2>Research Interests</h2>
         <ul class="interests">
-          <li><strong>Document understanding.</strong> In <a href="#dfar">DFAR</a>, I use a reward curriculum to teach agents to find visual evidence and use tools without expert demonstrations.</li>
-          <li><strong>Streaming video understanding.</strong> In <a href="#p2c">Prepare to Commit</a>, I use on-policy self-distillation to teach video models when to wait, prepare, cancel, or respond.</li>
+          <li><strong>Perception and reasoning.</strong> A model can misread the scale of a graph and still do the arithmetic correctly. I study how to distinguish perceptual errors from reasoning errors and trace how each affects the final answer.</li>
+          <li><strong>On-policy distillation.</strong> I explore how a teacher model can help a student correct a visual mistake without being misled by the student’s own explanation.</li>
+          <li><strong>Multimodal agents.</strong> My earlier work focused on reinforcement learning for <a href="#dfar">document question answering</a> and on <a href="#p2c">response timing in streaming video</a>.</li>
         </ul>
       </section>
 
@@ -124,27 +125,6 @@
 
       <section id="publications">
         <h2>Publications</h2>
-        <article class="paper" id="dfar">
-          <a class="preview" href="assets/dfar-framework.png" data-paper="dfar" aria-label="View DFAR figures">
-            <img class="thumb" src="assets/dfar-framework.png" width="2379" height="948" alt="DFAR agent, tool use and reward curriculum">
-            <span class="venue">AAAI 2027</span>
-            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#zoom"/></svg></span>
-          </a>
-          <div class="paper-info">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2612.31885" target="_blank" rel="noopener">DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering</a></h3>
-            <p class="authors" lang="en"><strong>Wenxuan Zhao</strong><sup>*</sup>, Xin Wei<sup>*</sup>, Zhiyu Lin<sup>†</sup>, Rongkang Wang, Hongbo Sun, Han Fang, Jinglin Xu, Ye Yuan, Zhongjiang He, Hao Sun<sup>†</sup></p>
-            <p class="where">AAAI Conference on Artificial Intelligence, 2027</p>
-            <div class="actions">
-              <a href="https://arxiv.org/pdf/2612.31885" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg>PDF</a>
-              <a href="https://github.com/Zenithwaltzxystus/DFAR" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
-              <button type="button" class="interactive cite" data-paper="dfar"><svg class="ico" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
-              <button type="button" class="interactive abstract-switch" aria-controls="dfar-abstract" aria-expanded="false">Abstract<svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
-            </div>
-          </div>
-          <div class="abstract" id="dfar-abstract" hidden>
-            <p>Finding the answer in a long document can require several steps. An agent may need to retrieve a page, crop a plot and read a tiny axis label. DFAR learns these actions without expert demonstrations. The reward first encourages valid tool calls, then puts more weight on relevant evidence and accurate answers. We evaluate the approach on ViDoSeek, SlideVQA and MMLongBench.</p>
-          </div>
-        </article>
         <article class="paper" id="p2c">
           <a class="preview" href="assets/p2c-framework.png" data-paper="p2c" aria-label="View Prepare to Commit figures">
             <img class="thumb" src="assets/p2c-framework.png" width="2100" height="1396" alt="Training and inference for the four-state video controller">
@@ -164,6 +144,27 @@
           </div>
           <div class="abstract" id="p2c-abstract" hidden>
             <p>A person picks up a kettle. Should a video assistant prepare to announce that water is being poured? What if the kettle goes straight back on the table? P2C allows the model to wait, prepare a response, cancel it or speak. During on-policy self-distillation, the model uses its own decision history to learn which action fits the evidence. This improves all eight timing metrics over continued supervised fine-tuning.</p>
+          </div>
+        </article>
+        <article class="paper" id="dfar">
+          <a class="preview" href="assets/dfar-framework.png" data-paper="dfar" aria-label="View DFAR figures">
+            <img class="thumb" src="assets/dfar-framework.png" width="2379" height="948" alt="DFAR agent, tool use and reward curriculum">
+            <span class="venue">AAAI 2027</span>
+            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#zoom"/></svg></span>
+          </a>
+          <div class="paper-info">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2612.31885" target="_blank" rel="noopener">DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering</a></h3>
+            <p class="authors" lang="en"><strong>Wenxuan Zhao</strong><sup>*</sup>, Xin Wei<sup>*</sup>, Zhiyu Lin<sup>†</sup>, Rongkang Wang, Hongbo Sun, Han Fang, Jinglin Xu, Ye Yuan, Zhongjiang He, Hao Sun<sup>†</sup></p>
+            <p class="where">AAAI Conference on Artificial Intelligence, 2027</p>
+            <div class="actions">
+              <a href="https://arxiv.org/pdf/2612.31885" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+              <a href="https://github.com/Zenithwaltzxystus/DFAR" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <button type="button" class="interactive cite" data-paper="dfar"><svg class="ico" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+              <button type="button" class="interactive abstract-switch" aria-controls="dfar-abstract" aria-expanded="false">Abstract<svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+            </div>
+          </div>
+          <div class="abstract" id="dfar-abstract" hidden>
+            <p>Finding the answer in a long document can require several steps. An agent may need to retrieve a page, crop a plot and read a tiny axis label. DFAR learns these actions without expert demonstrations. The reward first encourages valid tool calls, then puts more weight on relevant evidence and accurate answers. We evaluate the approach on ViDoSeek, SlideVQA and MMLongBench.</p>
           </div>
         </article>
         <p class="author-key">* Equal contribution &nbsp;&nbsp; † Corresponding author</p>
