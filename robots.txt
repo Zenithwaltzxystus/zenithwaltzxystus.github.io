@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zenithwaltzxystus.github.io/sitemap.xml
