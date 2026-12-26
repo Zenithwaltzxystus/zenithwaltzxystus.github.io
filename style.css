@@ -207,7 +207,7 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .modal-head h2 { font-size: 21px }
   pre { font-size:12.5px; padding: 13px }
 }
-@media (max-width:440px) {
+@media (max-width:500px) {
   .contact { flex-direction: column }
 }
 @media (max-width:405px) {
