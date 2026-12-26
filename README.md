@@ -16,4 +16,4 @@ GitHub Pages serves the root of the main branch. There is no build step.
 
 ## Credits
 
-The academic layout was inspired by [Wenxuan Wang’s homepage](https://yummytanmo.github.io/) and [Minimal Light](https://github.com/yaoyao-liu/minimal-light). The implementation is independent. Paper diagrams are from [DFAR](https://github.com/Zenithwaltzxystus/DFAR) and [Prepare to Commit](https://github.com/Zenithwaltzxystus/Prepare-to-Commit). Crimson Pro is bundled under the [SIL Open Font License](assets/fonts/OFL.txt).
+Paper diagrams are from [DFAR](https://github.com/Zenithwaltzxystus/DFAR) and [Prepare to Commit](https://github.com/Zenithwaltzxystus/Prepare-to-Commit). Crimson Pro is bundled under the [SIL Open Font License](assets/fonts/OFL.txt).
