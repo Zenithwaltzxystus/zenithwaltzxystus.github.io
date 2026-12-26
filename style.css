@@ -77,13 +77,14 @@ section+section { margin-top: 26px }
 .role { margin: 18px 0 6px; font-weight: 560; color: var(--strong); font-size: 19.5px }
 .affiliations { display: grid; gap: 3px }
 .institute { display: block; color: inherit; line-height: 1.36; font-size: 18.5px }
-.email,.social,.social a { display:flex; align-items:center; justify-content:center }
+.email,.social,.social > * { display:flex; align-items:center; justify-content:center }
 .email { gap: 3px; font: 13.5px/1.55 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: -.35px; margin: 12px -8px 0 0 }
 #copy-email { color: var(--muted); min-width: 23px; font-size: 14px }
-.social { margin: 16px 0 0; gap: 24px; font: 550 14px/1.5 var(--sans) }
-.social a { color:var(--navy); gap:7px; height:30px }
-.social a:hover { color:var(--link) }
-.social svg { font-size:19px }
+.social { margin: 11px 0 0; color: #043361 }
+[data-theme=dark] .social { color: var(--navy) }
+.social > * { width: 40px; height: 40px; color: inherit }
+.social svg { fill: currentColor }
+.social a:is(:hover,:focus-visible) { color: var(--link) }
 .interests { padding-left: 22px }
 .interests li { padding-left: 3px }
 .interests li+li { margin-top: 4px }
@@ -165,21 +166,20 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .alias,.social,.email { justify-content:flex-start; margin:0 }
   .contact { margin-top: -4px }
   .alias { font-size: 18px; margin-top: 1px }
-  .social { gap: 18px }
+  .social { margin-left: -8px }
   #about h2 { padding-right:0 }
 }
 @media (max-width:660px) {
   .layout { width: calc(100% - 40px); padding-top: 52px }
   .tools { top:11px }
-  .profile { grid-template-columns: 102px auto; gap:14px 16px; justify-content:start; padding-bottom:18px }
+  .profile { grid-template-columns: 102px auto; gap:14px 16px; justify-content:stretch; padding-bottom:18px }
   .avatar { grid-row: 1; width: 102px; height:102px }
   h1 { font-size:29px }
   .role { font-size: 17.5px; margin: 5px 0 2px }
   .institute { font-size: 16.5px; line-height:1.22 }
   .institute br { display:initial }
   .contact { display: flex; flex-wrap: wrap; grid-column: 1/-1; align-items:center; gap: 0 12px; justify-content: space-between; margin: 0 }
-  .social { font-size:13px; gap:12px }
-  .social svg { font-size:16px }
+  .social { margin:0 }
   .email { font-size:12.5px }
   body { font-size:18px; line-height:1.44 }
   h2 { font-size:25px; margin-bottom: 10px }
@@ -206,8 +206,10 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .modal-head h2 { font-size: 21px }
   pre { font-size:12.5px; padding: 13px }
 }
+@media (max-width:440px) {
+  .contact { flex-direction: column }
+}
 @media (max-width:405px) {
-  .social { gap: 12px }
   .profile { grid-template-columns:87px auto; column-gap:13px; row-gap:8px }
   .avatar { width:87px; height:87px }
   .layout { width:calc(100% - 32px) }
