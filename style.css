@@ -221,10 +221,6 @@ dialog .feedback { position:static; transform:none; margin-top:12px; background:
   .actions { gap:5px }
   .actions a, .actions button { padding:0 7px; gap:4px }
 }
-@media (max-width:450px) {
-  #p2c .actions { gap:4px }
-  #p2c .actions > * { flex:1 0 auto; gap:3px; padding-inline:3px }
-}
 @media (max-width:359px) {
   .paper-info .actions svg:not([aria-expanded] svg) { display:none }
   .pelican { display:none }
