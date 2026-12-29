@@ -12,7 +12,7 @@ GitHub Pages serves the root of the main branch. There is no build step.
 
 - Update the page content in index.html. Each paper has a stable section ID.
 - Keep the citation and figure captions in site.js in sync with the paper.
-- Update the public CV in assets/Wenxuan-Zhao-CV.pdf and change styles in style.css.
+- Change styles in style.css.
 
 ## Credits
 
