@@ -22,7 +22,7 @@
     try {if (['light','dark'].includes(localStorage.theme)) root.dataset.theme = localStorage.theme} catch {}
   </script>
   <link rel="stylesheet" href="style.css?v=8">
-  <script src="site.js?v=2" defer></script>
+  <script src="site.js?v=3" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Wenxuan Zhao","alternateName":["Vincent Zhao","Vincent"],
    "url":"https://zenithwaltzxystus.github.io/",
@@ -146,7 +146,7 @@
             <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#zoom"/></svg></span>
           </a>
           <div class="paper-info">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2612.36752" target="_blank" rel="noopener">Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing</a></h3>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2612.36752" target="_blank" rel="noopener">Prepare to Commit: Learning When to Respond in Streaming Video by Supervising Silent Actions</a></h3>
             <p class="authors" lang="en"><strong>Wenxuan Zhao</strong>, Xiaokun Feng, Rongkang Wang, Kaiqi Huang<sup>†</sup></p>
             <p class="where">arXiv preprint, 2026</p>
             <div class="actions">
@@ -157,7 +157,7 @@
             </div>
           </div>
           <div class="abstract" id="p2c-abstract" hidden>
-            <p>A person picks up a kettle. Should a video assistant prepare to announce that water is being poured? What if the kettle goes straight back on the table? P2C allows the model to wait, prepare a response, cancel it or speak. During on-policy self-distillation, the model uses its own decision history to learn which action fits the evidence. This improves all eight timing metrics over continued supervised fine-tuning.</p>
+            <p>If an event never occurs, a model that prepares and then cancels receives the same binary timing labels as one that simply waits. Even a fine-grained label can become invalid when the model departs from the reference trajectory. We introduce Prepare to Commit (P2C), a framework for supervising silent actions in streaming video. Its four-state controller can wait, prepare a response, or cancel that preparation. Only commit triggers an answer. During on-policy self-distillation (OPSD), we recompute targets from visual annotations and the student's own action history. Given the target and evidence, the model acts as its own teacher. The unhinted student matches the teacher's distribution over legal actions. Across LiveProBench, Omni-MMI, and IPI Bench, P2C-OPSD outperforms continued supervised fine-tuning of the same controller on all eight timing metrics. Distillation also outperforms fitting the recomputed targets directly on six of these metrics. State-guided frame selection and single-pass action decoding reduce median controller latency by 31.7% relative to full-window inference.</p>
           </div>
         </article>
         <article class="paper" id="dfar">

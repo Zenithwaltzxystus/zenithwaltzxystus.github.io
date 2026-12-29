@@ -78,7 +78,7 @@ const papers = {
     name: 'Prepare to Commit',
     bib: [
       '@misc{zhao2026prepare,',
-      '  title         = {Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing},',
+      '  title         = {Prepare to Commit: Learning When to Respond in Streaming Video by Supervising Silent Actions},',
       '  author        = {Wenxuan Zhao and Xiaokun Feng and Rongkang Wang and Kaiqi Huang},',
       '  year          = {2026},',
       '  eprint        = {2612.36752},',
