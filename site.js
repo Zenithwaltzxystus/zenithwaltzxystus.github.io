@@ -79,7 +79,7 @@ const papers = {
     bib: [
       '@misc{zhao2026prepare,',
       '  title         = {Prepare to Commit: Learning When to Respond in Streaming Video by Supervising Silent Actions},',
-      '  author        = {Wenxuan Zhao and Xiaokun Feng and Rongkang Wang and Kaiqi Huang},',
+      '  author        = {Wenxuan Zhao and Xiaokun Feng and Rongkang Wang and Zhongyu Shi and Chusen Li and Kaiqi Huang},',
       '  year          = {2026},',
       '  eprint        = {2612.36752},',
       '  archivePrefix = {arXiv},',
